@@ -114,8 +114,7 @@ python main.py
 
 ## 👤 Автор
 
-    Igor Volkov (@igorvolk1961
-    )
+    Igor Volkov (@igorvolk1961)
 
 ## 📄 Лицензия
 Проект доступен в открытом доступе.
